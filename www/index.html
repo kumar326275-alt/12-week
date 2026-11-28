@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#101827"><title>12-Week Transformation</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="eyebrow">YOUR PERSONAL PLAN</div>
+  <h1>12-Week<br><span>Transformation</span></h1>
+  <p>29 Nov 2026 – 20 Feb 2027</p>
+</header>
+<main>
+  <section class="hero card">
+    <div class="hero-top"><div><div class="muted">YOUR JOURNEY</div><div class="big" id="dayLabel">Day 1 of 84</div></div><div class="ring" id="ring"><b id="percent">0%</b></div></div>
+    <div class="bar"><i id="barFill"></i></div>
+    <div class="stats"><div><b id="doneCount">0</b><small>Tasks done today</small></div><div><b id="daysDone">0</b><small>Days completed</small></div><div><b id="leftDays">84</b><small>Days left</small></div></div>
+  </section>
+
+  <nav class="tabs">
+    <button class="tab active" data-tab="today">Today</button>
+    <button class="tab" data-tab="workout">Workout</button>
+    <button class="tab" data-tab="progress">Progress</button>
+  </nav>
+
+  <section id="today" class="panel active">
+    <div class="section-head"><div><div class="muted">DAILY ROUTINE</div><h2 id="dateTitle">Day 1</h2></div><input type="date" id="datePicker" aria-label="Choose date"></div>
+    <div class="toggle-row"><span>College day</span><label class="switch"><input type="checkbox" id="collegeToggle"><span></span></label></div>
+    <div id="taskList"></div>
+<div class="card"><div class="muted">WAKE-UP ALARM</div><h3 style="margin:6px 0 10px">Daily wake-up reminder</h3><div class="alarm-row"><input type="time" id="alarmTime" value="04:45"><button id="alarmBtn">Enable alarm</button></div><p class="muted tiny" id="alarmStatus">Set your wake-up reminder and allow notifications.</p></div>
+<div class="card"><div class="muted">DISTRACTION CONTROL</div><h3 style="margin:6px 0 8px">Focus mode</h3><p class="note">During scheduled work hours, Focus mode returns you to Home if you open a distracting app. YouTube and essential system apps are allowed. Android Accessibility permission is required.</p><button class="secondary full" id="focusSetupBtn">Set up app blocking</button><p class="muted tiny" id="focusStatus">Not enabled yet.</p></div>
+    <div class="card note"><b>Daily reminders</b><p>Drink water, eat balanced meals, reduce added sugar and aim for 7–9 hours of sleep. If you miss a task, continue with the next one.</p></div>
+  </section>
+
+  <section id="workout" class="panel">
+    <div class="muted">WEEKLY FITNESS PLAN</div><h2>Your workouts</h2>
+    <div id="workoutList"></div>
+    <div class="card note"><b>Progress safely</b><p>Warm up before exercise, keep good form and rest when needed. Start with manageable sets and increase gradually. Stop if you feel chest pain, dizziness or sharp pain.</p></div>
+  </section>
+
+  <section id="progress" class="panel">
+    <div class="muted">YOUR 84-DAY JOURNEY</div><h2>Progress tracker</h2>
+    <div class="card"><div class="stats"><div><b id="pTasks">0</b><small>Tasks checked</small></div><div><b id="pDays">0</b><small>Days completed</small></div><div><b>84</b><small>Total days</small></div></div></div>
+    <h3>Daily completion</h3><div class="calendar" id="calendar"></div>
+    <button class="secondary full" id="exportBtn">Export my progress</button>
+    <p class="muted tiny">Your checklist is saved on this phone. Export a backup before clearing app data or changing phones.</p>
+  </section>
+</main>
+<footer>Small steps every day. Keep going. 💪</footer>
+<script src="app.js"></script>
+</body></html>
